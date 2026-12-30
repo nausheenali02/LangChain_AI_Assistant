@@ -48,7 +48,7 @@ LangChain_AI_Assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL]
+git clone https://github.com/nausheenali02/LangChain_AI_Assistant
 cd LangChain_AI_Assistant
 ```
 
